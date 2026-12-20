@@ -1,0 +1,18 @@
+Arailym Maxalamova | S23068314 | Narxoz University | CSS4004
+RUN_ID  CWFB-ARAILYM-RUN01
+Repository  https://github.com/ArailymMertyui/campus-wallet-backup.git
+Measured HEAD  802b977752663ec46dea62e0909e71fed7d38721
+Final commit   Awaiting local final-release tag        
+Endterm tags  endterm and endterm-pre-defense at 43b853a
+Host  macOS 26.5.2 / Apple M4 arm64 / 16 GiB
+Docker 29.3.0 / Compose v5.1.0 / project campus-wallet-backup
+MinIO  http://localhost:9000 / campus-wallet-arailym-run01
+Observed window  20 Dec 2026, approx. 12:12–13:25 UTC+05
+Integration  5/6 initially, then 6/6 in 6.96 s with two warnings
+Worker  attempt 2 verified 25 s after confirmed stop
+DB  one down, 50 requests, 0 errors. Two down, HTTP 500, no row.
+Load  1, 5, 10 clients / 4.26, 12.31, 15.13 req per s / 0 errors
+B8  health OK. Transfer and restore tested in B7, loads in B9.
+Redeploy  DB summary and 135-object listing matched.
+Limits  one host, one MinIO, local auth, no leader trace in B6.
+Clean tag smoke results are recorded separately after local execution.

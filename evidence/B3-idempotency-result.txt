@@ -1,0 +1,4 @@
+Same transfer ID: PASSED
+Balances unchanged: PASSED
+Exactly two ledger entries: PASSED
+IDEMPOTENCY TEST PASSED

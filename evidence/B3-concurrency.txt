@@ -1,0 +1,5 @@
+Sanzhar HTTP: 201
+{"transfer_id":"6ff06cc8-80ae-4b71-91eb-29616300a7ac","run_id":"CWFB-ARAILYM-RUN01","idempotency_key":"race-A-CWFB-ARAILYM-RUN01","from_account":"da2285be-956b-41ce-a7fc-9295b32cbc36","to_account":"54e7cb24-bf4d-4830-bf79-289b7a91974e","amount":"80.00","status":"RECEIPT_PENDING","receipt":{"file_id":"5718dfde-8644-42bb-8591-dd4732102848","run_id":"CWFB-ARAILYM-RUN01","owner_name":"wallet-service","original_name":"receipt-6ff06cc8-80ae-4b71-91eb-29616300a7ac.json","file_kind":"RECEIPT","transfer_id":"6ff06cc8-80ae-4b71-91eb-29616300a7ac","sha256":null,"size_bytes":null,"status":"PENDING"}}
+Ramazan HTTP: 409
+{"detail":"Insufficient balance"}
+EXPECTED HTTP STATUS CODES: PASSED

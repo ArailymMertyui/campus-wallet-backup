@@ -1,0 +1,27 @@
+[
+    {
+        "account_id": "c763e2d0-68cb-417f-a677-d8fab790171a",
+        "owner_name": "Adiya-CWFB-ARAILYM-RUN01",
+        "balance": "175.00"
+    },
+    {
+        "account_id": "da2285be-956b-41ce-a7fc-9295b32cbc36",
+        "owner_name": "Aiym-CWFB-ARAILYM-RUN01",
+        "balance": "20.00"
+    },
+    {
+        "account_id": "1d0edef2-c0aa-4c3f-b990-e74638feb1b2",
+        "owner_name": "Arailym-CWFB-ARAILYM-RUN01",
+        "balance": "925.00"
+    },
+    {
+        "account_id": "5c4d30cd-f745-45ec-b9bb-bd2af7c4e899",
+        "owner_name": "Ramazan-CWFB-ARAILYM-RUN01",
+        "balance": "0.00"
+    },
+    {
+        "account_id": "54e7cb24-bf4d-4830-bf79-289b7a91974e",
+        "owner_name": "Sanzhar-CWFB-ARAILYM-RUN01",
+        "balance": "80.00"
+    }
+]

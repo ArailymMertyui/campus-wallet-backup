@@ -1,0 +1,4 @@
+local     campus-wallet-backup_minio-data
+local     campus-wallet-backup_yb1-data
+local     campus-wallet-backup_yb2-data
+local     campus-wallet-backup_yb3-data

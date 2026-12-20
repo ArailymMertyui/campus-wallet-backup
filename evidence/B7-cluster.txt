@@ -1,0 +1,7 @@
+ host | port | node_type 
+------+------+-----------
+ yb1  | 5433 | primary
+ yb2  | 5433 | primary
+ yb3  | 5433 | primary
+(3 rows)
+

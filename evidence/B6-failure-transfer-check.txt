@@ -1,0 +1,4 @@
+ transfer_id | amount | status 
+-------------+--------+--------
+(0 rows)
+

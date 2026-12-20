@@ -1,0 +1,6 @@
+{
+    "file_id": "5b1d192f-9820-436e-b998-6a9dcaa8a44a",
+    "status": "RESTORED",
+    "restored_key": "restored/CWFB-ARAILYM-RUN01/5b1d192f-9820-436e-b998-6a9dcaa8a44a/receipt-d1ef013b-03f5-4dbc-b292-ea5be24bafc3.json",
+    "sha256": "786c7643c83da8029969e4a13ac394a636b25452073e138a907ff9153500ef7d"
+}

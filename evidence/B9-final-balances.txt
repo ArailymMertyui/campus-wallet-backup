@@ -1,0 +1,15 @@
+                  owner_name                   | balance 
+-----------------------------------------------+---------
+ Adiya-CWFB-ARAILYM-RUN01                      |  375.00
+ Aiym-CWFB-ARAILYM-RUN01                       |   20.00
+ Arailym-CWFB-ARAILYM-RUN01                    |  725.00
+ Ramazan-CWFB-ARAILYM-RUN01                    |    0.00
+ Sanzhar-CWFB-ARAILYM-RUN01                    |   80.00
+ poor-2b62c811-0d38-494e-9630-49286266b86a     |   10.00
+ poor-da49b27b-7741-4568-a108-66c527d317c5     |   10.00
+ receiver-74d3afc9-377b-40f3-ab30-bf27a4932690 |   83.00
+ receiver-a7d389e0-ea9a-4125-b7c8-57bbcbb37368 |   83.00
+ sender-025c7fc9-ca4a-4fbf-89b6-1d27556f1209   |  967.00
+ sender-dbcb27fb-d41f-4412-9f99-e32fc60c8be0   |  967.00
+(11 rows)
+

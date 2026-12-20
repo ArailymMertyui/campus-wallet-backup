@@ -1,0 +1,5 @@
+ accounts | total_balance | transfers | ledger_entries | files 
+----------+---------------+-----------+----------------+-------
+       11 |       3320.00 |        58 |            116 |    68
+(1 row)
+

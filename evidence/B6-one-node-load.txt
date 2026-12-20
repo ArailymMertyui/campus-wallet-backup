@@ -1,0 +1,7 @@
+Sun Dec 20 12:46:21 +05 2026
+Stopping yb2 during workload
+Sun Dec 20 12:46:22 +05 2026
+ Container campus-wallet-backup-yb2-1 Stopping 
+ Container campus-wallet-backup-yb2-1 Stopped 
+{'requests': 50, 'concurrency': 5, 'seconds': 18.21, 'requests_per_second': 2.75, 'median_ms': 321.79, 'p95_ms': 15353.22, 'errors': 0}
+Sun Dec 20 12:46:39 +05 2026

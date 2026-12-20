@@ -1,0 +1,4 @@
+backup-worker-1-1  | 2026-12-20 07:36:11,350 INFO starting worker=worker-1 run=CWFB-ARAILYM-RUN01
+backup-worker-2-1  | 2026-12-20 07:36:11,344 INFO starting worker=worker-2 run=CWFB-ARAILYM-RUN01
+backup-worker-1-1  | 2026-12-20 07:40:19,363 INFO backup verified file=52c897bf-a55a-46ff-addd-a96a4269cb42 attempts=2
+backup-worker-2-1  | 2026-12-20 07:40:20,872 INFO starting worker=worker-2 run=CWFB-ARAILYM-RUN01

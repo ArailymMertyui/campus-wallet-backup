@@ -1,0 +1,11 @@
+Sun Dec 20 13:19:35 +05 2026
+ProductName:		macOS
+ProductVersion:		26.5.2
+BuildVersion:		25F84
+arm64
+Apple M4
+17179869184
+Docker version 29.3.0, build 5927d80
+Docker Compose version v5.1.0
+802b977752663ec46dea62e0909e71fed7d38721
+CWFB-ARAILYM-RUN01

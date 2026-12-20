@@ -1,0 +1,5 @@
+       run_id       | total_balance 
+--------------------+---------------
+ CWFB-ARAILYM-RUN01 |       1200.00
+(1 row)
+

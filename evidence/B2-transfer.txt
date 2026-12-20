@@ -1,0 +1,20 @@
+{
+    "transfer_id": "d1ef013b-03f5-4dbc-b292-ea5be24bafc3",
+    "run_id": "CWFB-ARAILYM-RUN01",
+    "idempotency_key": "pay-CWFB-ARAILYM-RUN01-001",
+    "from_account": "1d0edef2-c0aa-4c3f-b990-e74638feb1b2",
+    "to_account": "c763e2d0-68cb-417f-a677-d8fab790171a",
+    "amount": "25.00",
+    "status": "RECEIPT_PENDING",
+    "receipt": {
+        "file_id": "5b1d192f-9820-436e-b998-6a9dcaa8a44a",
+        "run_id": "CWFB-ARAILYM-RUN01",
+        "owner_name": "wallet-service",
+        "original_name": "receipt-d1ef013b-03f5-4dbc-b292-ea5be24bafc3.json",
+        "file_kind": "RECEIPT",
+        "transfer_id": "d1ef013b-03f5-4dbc-b292-ea5be24bafc3",
+        "sha256": null,
+        "size_bytes": null,
+        "status": "PENDING"
+    }
+}

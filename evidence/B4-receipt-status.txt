@@ -1,0 +1,19 @@
+{
+    "file": {
+        "file_id": "5b1d192f-9820-436e-b998-6a9dcaa8a44a",
+        "run_id": "CWFB-ARAILYM-RUN01",
+        "owner_name": "wallet-service",
+        "original_name": "receipt-d1ef013b-03f5-4dbc-b292-ea5be24bafc3.json",
+        "file_kind": "RECEIPT",
+        "transfer_id": "d1ef013b-03f5-4dbc-b292-ea5be24bafc3",
+        "sha256": "786c7643c83da8029969e4a13ac394a636b25452073e138a907ff9153500ef7d",
+        "size_bytes": 497,
+        "status": "BACKED_UP"
+    },
+    "backup_job": {
+        "status": "VERIFIED",
+        "worker_id": "worker-1",
+        "attempts": 1,
+        "last_error": null
+    }
+}

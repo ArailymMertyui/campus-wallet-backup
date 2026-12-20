@@ -1,0 +1,5 @@
+ total_ledger_entries 
+----------------------
+                  104
+(1 row)
+

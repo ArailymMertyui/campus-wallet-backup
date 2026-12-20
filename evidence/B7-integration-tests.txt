@@ -1,0 +1,40 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.3.5, pluggy-1.7.0 -- /usr/local/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /service
+plugins: anyio-4.16.0
+collecting ... collected 6 items
+
+tests/test_integration.py::test_health PASSED                            [ 16%]
+tests/test_integration.py::test_wallet_transfer_and_idempotency FAILED   [ 33%]
+tests/test_integration.py::test_two_ledger_entries PASSED                [ 50%]
+tests/test_integration.py::test_insufficient_balance PASSED              [ 66%]
+tests/test_integration.py::test_receipt_is_backed_up PASSED              [ 83%]
+tests/test_integration.py::test_upload_backup_loss_and_restore PASSED    [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_wallet_transfer_and_idempotency _____________________
+
+wallet = ('17715900-9bb5-43a3-a7eb-388edb55a266', '62d65bbd-eba9-4c42-bd21-80d2e832b465')
+
+    def test_wallet_transfer_and_idempotency(wallet):
+        sender, receiver = wallet
+        key = f"test-{uuid.uuid4()}"
+        first = transfer(sender, receiver, 25, key)
+        second = transfer(sender, receiver, 25, key)
+>       assert first.status_code == 201 and second.status_code == 200
+E       assert (201 == 201 and 201 == 200)
+E        +  where 201 = <Response [201 Created]>.status_code
+E        +  and   201 = <Response [201 Created]>.status_code
+
+tests/test_integration.py:54: AssertionError
+=============================== warnings summary ===============================
+tests/test_integration.py::test_upload_backup_loss_and_restore
+tests/test_integration.py::test_upload_backup_loss_and_restore
+  /usr/local/lib/python3.12/site-packages/botocore/auth.py:422: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    datetime_now = datetime.datetime.utcnow()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_integration.py::test_wallet_transfer_and_idempotency - asse...
+=================== 1 failed, 5 passed, 2 warnings in 7.10s ====================
